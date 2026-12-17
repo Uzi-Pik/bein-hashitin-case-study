@@ -1,6 +1,6 @@
 # בין השיטין | Bein HaShitin
 
-An offline Hebrew workspace for reading classical Jewish texts side by side and taking notes. This repo describes the project. It does not include the app or its library.
+An offline Hebrew workspace for reading texts side by side and taking notes. This repo describes the project. A runnable preview is available under [Releases](https://github.com/Uzi-Pik/bein-hashitin-case-study/releases). The preview includes original sample text, not the full library or any personal notes.
 
 ## Keeping notes with the right text
 
@@ -13,5 +13,5 @@ One test reproduced a bug: after switching to a different work at the same locat
 Projects can be saved and reopened with their note locations intact. Local Word and plain-text exports are meant for reading or editing outside the app.
 
 <div dir="rtl" lang="he">
-בין השיטין היא סביבת קריאה וכתיבה בעברית שפועלת ללא חיבור לרשת. אפשר להשוות מקורות ולשמור הערות לצד הטקסט שאליו הן שייכות. המאגר כולל תיאור בלבד, בלי התוכנה, הטקסטים, צילומי מסך או הערות אישיות.
+בין השיטין היא סביבת קריאה וכתיבה בעברית שפועלת ללא חיבור לרשת. אפשר להשוות מקורות ולשמור הערות לצד הטקסט שאליו הן שייכות. ב־[Releases](https://github.com/Uzi-Pik/bein-hashitin-case-study/releases) יש גרסה להורדה עם טקסטים מקוריים להדגמה בלבד, בלי הספרייה המלאה ובלי הערות אישיות.
 </div>
